@@ -34,7 +34,7 @@ poyo==0.5.0
 prompt-toolkit==3.0.8
 ptyprocess==0.6.0
 pycparser==2.20
-Pygments==2.7.2
+Pygments==2.20.0
 pyOpenSSL==19.1.0
 python-dateutil==2.8.1
 python-slugify==4.0.1
